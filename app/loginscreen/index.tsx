@@ -50,7 +50,7 @@ export default function LoginScreen() {
       >
         <View style={styles.overlay}>
           <View style={styles.container}>
-            <Text style={styles.header}>Login Disini!</Text>
+            <Text style={styles.header}>biimzxz store</Text>
 
             <TextInput
               style={styles.input}

@@ -15,17 +15,17 @@ const users = {
 const user = [
     {
         id: 0,
-        name: "Rahmat Murdiyanto",
+        name: "Prabowo Subianto",
         age: 25,
-        email: "rahmat@gmail.com",
+        email: "presidenr1@gmail.com",
         address: "Jl. Sindang Sari No. 3, Tangerang",
         createdAt: "27-Sept-2023"
     },
     {
         id: 1,
-        name: "Sahroni Ismail",
+        name: "Raka Buming Gonjang Ganjing",
         age: 30,
-        email: "sahroni@gmail.com",
+        email: "rakabgg@gmail.com",
         address: "Jl. Sudirman No.2, Tangerang",
         createdAt: "28-Apr-2023"
     }
@@ -35,20 +35,20 @@ const user = [
 const product = [
     {
         id: 0,
-        name: "Baju Hooligans",
+        name: "Baju Bahlil Scammer",
         brand: "Tshirt",
         price: 98000,
         stock: 10,
-        description: "Baju Hooligans dengan desain keren dan bahan berkualitas tinggi",
+        description: "Baju Bahlil dengan desain keren dan bahan berkualitas tinggi",
         createdAt: "04-Nov-2021"
     },
     {
         id: 1,
-        name: "Jacket Troublemarker",
-        brand: "Troublemarker",
+        name: "Jacket Republik Kandang Babi",
+        brand: "Biimzxz",
         price: 150000,
         stock: 50,
-        description: "Jacket Troublemarker dengan desain stylish dan bahan berkualitas tinggi",
+        description: "Jacket Republik Kandang Babi dengan desain stylish dan bahan berkualitas tinggi",
         createdAt: "05-Jun-2023"
     }
 ];

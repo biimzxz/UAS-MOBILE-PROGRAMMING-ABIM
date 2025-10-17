@@ -53,9 +53,9 @@ export default function HomeScreen() {
     <View style={styles.screen}>
       {/* HEADER */}
       <View style={styles.head}>
-        <Text style={styles.appName}>Cekk App</Text>
+        <Text style={styles.appName}>Biimzxz App</Text>
         <Text style={styles.welcomeText}>
-          Selamat datang, Pengguna Cekk App!
+          Selamat datang, Pengguna biimzxz App!
         </Text>
       </View>
 
